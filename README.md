@@ -11,6 +11,10 @@ changes its mind as answers come in, and ends with a cafe layout you can walk th
 [![Live app](https://img.shields.io/badge/Live_app-open-0A84FF?style=for-the-badge)](https://lzxgetoffearly-a11y.github.io/Flashpoint_Hackthon_StoreFit/)
 [![Run log](https://img.shields.io/badge/Run_log-REPORT.md-555555?style=for-the-badge)](agent/runs/2026-11-22T05-58-32/REPORT.md)
 
+[![2nd place · Best Pitch](https://img.shields.io/badge/🥈_2nd_place-Best_Pitch-C0C0C0?style=for-the-badge)](https://www.linkedin.com/posts/shelley-huang-385566280_ai-aiagents-mcp-ugcPost-7531386494666719232-pMdr/)
+
+**🥈 2nd place and Best Pitch** at the Flashpoint.AI × CUB Columbia AI Club Hackathon (30+ teams, 10+ finalists).
+
 <sub>Flashpoint MCP Challenge · Flashpoint AI × CUB Hackathon · Nov 2026</sub>
 
 <br>
@@ -118,7 +122,7 @@ Each run writes `agent/runs/<id>/` with `REPORT.md` (readable account), `log.jso
 
 ## StoreFit, the product underneath
 
-StoreFit helps a first-time owner open a small cafe in New York. It ranks real vacant storefronts near Columbia using live NYC open data, then fits a counter, queue and seats into the chosen space in 3D and checks them against accessibility and building rules.
+StoreFit won **2nd place and Best Pitch** at the hackathon. It helps a first-time owner open a small cafe in New York. It ranks real vacant storefronts near Columbia using live NYC open data, then fits a counter, queue and seats into the chosen space in 3D and checks them against accessibility and building rules.
 
 **[Try it live](https://lzxgetoffearly-a11y.github.io/Flashpoint_Hackthon_StoreFit/)** (no login): click **Start a search** → pick **2905 Broadway** → **Fit a cafe in this space**.
 
