@@ -10,7 +10,7 @@
 
 <br><br>
 
-<a href="https://lzxgetoffearly-a11y.github.io/Flashpoint_Hackthon_StoreFit/storefit-promo.mp4"><img src="docs/promo-cover.gif" alt="StoreFit film: the 3D cafe layout lighting up. Click to watch." width="100%"></a>
+<a href="https://lzxgetoffearly-a11y.github.io/Flashpoint_Hackthon_StoreFit/storefit-promo.mp4"><img src="docs/promo-cover.gif" alt="StoreFit highlights: Google 3D flyover, LiDAR point cloud, 3D layout, walk-in. Click to watch the film." width="100%"></a>
 
 [![Watch the film](https://img.shields.io/badge/▶%20Watch%20the%20film-50s-111111?style=for-the-badge)](https://lzxgetoffearly-a11y.github.io/Flashpoint_Hackthon_StoreFit/storefit-promo.mp4)
 [![Try it live](https://img.shields.io/badge/Try%20it%20live-→-111111?style=for-the-badge)](https://lzxgetoffearly-a11y.github.io/Flashpoint_Hackthon_StoreFit/)
